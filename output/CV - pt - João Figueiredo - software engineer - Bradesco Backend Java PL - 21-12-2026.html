@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CV - João Figueiredo - Desenvolvedor Backend Java</title>
+  <style>
+    @page { size: A4; margin: 0; }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    body {
+      font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;
+      font-size: 9pt;
+      line-height: 1.26;
+      color: #1a1a1a;
+      background: #e8e8e8;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 24px 12px;
+    }
+    .page {
+      width: 21cm;
+      min-height: 29.7cm;
+      background: #fff;
+      padding: 0.55cm 1.05cm;
+      box-shadow: 0 4px 20px rgba(0,0,0,.12);
+      margin-bottom: 24px;
+      position: relative;
+    }
+    header { text-align: center; margin-bottom: 10px; }
+    header h1 {
+      font-size: 20pt;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+      color: #111;
+    }
+    .contact-bar {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 3px 15px;
+      margin-top: 2px;
+      font-size: 8.6pt;
+      color: #333;
+    }
+    .contact-bar a { color: #2563eb; text-decoration: none; }
+    .contact-bar a:hover { text-decoration: underline; }
+    .contact-bar span { white-space: nowrap; }
+    .section { margin-bottom: 6px; }
+    .section-heading {
+      font-size: 10pt;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      color: #111;
+      border-bottom: 1.5px solid #111;
+      padding-bottom: 1px;
+      margin-bottom: 3px;
+    }
+    .summary-text { text-align: justify; }
+    .entry { margin-bottom: 4px; }
+    .entry-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 1px 12px;
+    }
+    .entry-title {
+      font-size: 10.5pt;
+      font-weight: 700;
+      color: #111;
+    }
+    .entry-subtitle {
+      font-size: 9.5pt;
+      color: #444;
+    }
+    .entry-date {
+      font-size: 8.6pt;
+      color: #666;
+      white-space: nowrap;
+    }
+    .entry-body { margin-top: 0; }
+    .entry-body ul { padding-left: 15px; margin-bottom: 1px; }
+    .entry-body ul li { margin-bottom: 0.5px; text-align: justify; }
+    .entry-tools { font-size: 8.6pt; color: #555; margin-top: 0; }
+    .tech-line { margin-bottom: 2px; }
+    .tech-line strong { font-weight: 600; }
+    .edu-block { margin-bottom: 5px; }
+    .edu-block .entry-header { margin-bottom: 0; }
+    .edu-details { font-size: 8.6pt; color: #444; padding-left: 0; list-style: none; }
+    .edu-details li { margin-bottom: 0; }
+    @media print {
+      body { background: none; padding: 0; }
+      .page { box-shadow: none; margin: 0; padding: 0.55cm 1.05cm; width: 100%; min-height: 100%; }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header>
+      <h1>João Figueiredo</h1>
+      <div class="contact-bar">
+        <span>São Paulo, Brasil</span>
+        <span><a href="mailto:defigueiredojoaopedro@gmail.com">defigueiredojoaopedro@gmail.com</a></span>
+        <span>+55 11 99004 0694</span>
+        <span><a href="https://www.figueiredojoaopedro02.com">figueiredojoaopedro02.com</a></span>
+        <span><a href="https://github.com/figueiredojoaopedro">github.com/figueiredojoaopedro</a></span>
+      </div>
+    </header>
+
+    <div class="section">
+      <div class="section-heading">Resumo</div>
+      <p class="summary-text">Desenvolvedor backend com mais de 5 anos de experiência em APIs e microsserviços de alta disponibilidade e performance para crédito e empréstimos. Vivência em crédito consignado na XP Inc., com produtos que geram mais de US$ 7 milhões por dia. Experiência em Azure, Kubernetes (AKS), MongoDB, Redis e CI/CD, além de investigação e resolução de incidentes em produção. Conhecimento em Java (em estudo), C# e .NET, com aplicação de IA no desenvolvimento de software e foco em automação.</p>
+    </div>
+
+    <div class="section">
+      <div class="section-heading">Experiência</div>
+
+      <div class="entry">
+        <div class="entry-header">
+          <span class="entry-title">Engenheiro de Software</span>
+          <span class="entry-date">Junho 2026 – Presente</span>
+        </div>
+        <div class="entry-subtitle">XP Inc. · São Paulo, Brasil</div>
+        <div class="entry-body">
+          <ul>
+            <li>Desenvolve e mantém microsserviços escaláveis e de alta performance que suportam os produtos de crédito e empréstimos da XP para pessoa física, gerando mais de US$ 7 milhões por dia.</li>
+            <li>Atua em empréstimo com garantia, sem garantia e <strong>consignado</strong>, contribuindo para a confiabilidade, disponibilidade e continuidade dos serviços em produção.</li>
+            <li>Investiga e resolve incidentes em produção, realizando análise de causa raiz, diagnóstico de serviços distribuídos e deploy de correções em cenários operacionais críticos.</li>
+            <li>Desenvolve mecanismos de resiliência e tolerância a falhas para aplicações de empréstimo (retries assíncronos, fallback e circuit breakers), elevando a confiabilidade sob falhas parciais.</li>
+            <li>Implementou novo fluxo de originação de crédito com garantia de bens previdenciários, automatizando 100% do fluxo do backoffice para venda do produto.</li>
+            <li>Colabora com equipes de engenharia e produto em ambiente Agile/Scrum, aplicando Clean Architecture e Domain-Driven Design (DDD), e contribui para a observabilidade de produção por meio do ProductSetup, aplicação interna de monitoramento.</li>
+          </ul>
+          <div class="entry-tools"><strong>Tecnologias:</strong> C#, .NET, Node.js, Azure, Kafka, Kubernetes (AKS), Docker, SQL Server, PostgreSQL, MongoDB, Redis, RabbitMQ, CI/CD, Grafana, Dynatrace</div>
+        </div>
+      </div>
+
+      <div class="entry">
+        <div class="entry-header">
+          <span class="entry-title">Engenheiro de Software</span>
+          <span class="entry-date">Junho 2022 – Junho 2026</span>
+        </div>
+        <div class="entry-subtitle">Automatic Data Processing – ADP · São Paulo, Brasil</div>
+        <div class="entry-body">
+          <ul>
+            <li>Projetou e implementou soluções de backend com Node.js e TypeScript, criando APIs e automatizando jobs para múltiplas equipes e projetos internos.</li>
+            <li>Automatizou a triagem de tickets por senioridade, tempo de casa e especialização, eliminando 100% do trabalho manual e reduzindo em 60% as solicitações ao atendimento.</li>
+            <li>Desenvolveu e implantou aplicações serverless na AWS (Lambda, API Gateway, DynamoDB) e infraestrutura como código com AWS CDK, reduzindo problemas de deploy em 97%.</li>
+            <li>Integrou chatbots com IBM Watson para Brasil e Chile (adoção acima de 45% e 97% de satisfação do cliente) e construiu suite de testes para validar respostas de IA, reduzindo bugs em produção em 95%.</li>
+            <li>Desenvolveu sistema de notificações do chatbot com cerca de 20.000 visualizações por campanha e migrou 100% de uma base de conhecimento terceirizada para o EKM, solução local de IA.</li>
+            <li>Atuou em projetos internacionais com equipes globais, aplicando TDD, CI/CD e Clean Architecture.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="section-heading">Projetos</div>
+
+      <div class="entry">
+        <div class="entry-header">
+          <span class="entry-title">casarnos.com.br</span>
+          <span class="entry-date"><a href="https://casarnos.com.br">casarnos.com.br</a></span>
+        </div>
+        <div class="entry-body">
+          <ul>
+            <li>SaaS para listas de presentes e confirmação de presença de casamento, com convites online, banco relacional, autenticação e deploys conteinerizados.</li>
+          </ul>
+          <div class="entry-tools"><strong>Ferramentas:</strong> Node.js, Next.js, TypeScript, PostgreSQL, AWS RDS, Docker, Tailwind CSS, Framer Motion, Vercel</div>
+        </div>
+      </div>
+
+      <div class="entry">
+        <div class="entry-header">
+          <span class="entry-title">everlasting-mementos</span>
+        </div>
+        <div class="entry-body">
+          <ul>
+            <li>Plataforma AI-first com RAG e agentes autônomos, armazenamento NoSQL e streaming de dados, publicada em produção.</li>
+          </ul>
+          <div class="entry-tools"><strong>Ferramentas:</strong> Next.js, TypeScript, Docker, Firebase, NoSQL, IA, RAG, Agents, Tailwind CSS, Vercel</div>
+        </div>
+      </div>
+
+      <div class="entry">
+        <div class="entry-header">
+          <span class="entry-title">Easy Video Editor</span>
+          <span class="entry-date"><a href="https://github.com/figueiredojoaopedro/easy-video-editor">easy-video-editor</a></span>
+        </div>
+        <div class="entry-body">
+          <ul>
+            <li>Ferramenta CLI em Node.js para unir, cortar e processar vídeos com eficiência usando FFmpeg.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="section-heading">Tecnologias</div>
+      <div class="tech-line"><strong>Linguagens &amp; Backend:</strong> Java (em estudo), C#, .NET, Node.js, TypeScript, JavaScript, SQL, Python</div>
+      <div class="tech-line"><strong>APIs &amp; Microsserviços:</strong> REST APIs, Mensageria (Kafka, RabbitMQ), Clean Architecture, DDD, SOLID, Performance e Refatoração</div>
+      <div class="tech-line"><strong>Cloud &amp; DevOps:</strong> Azure, Kubernetes (AKS), Docker, CI/CD, Git, Grafana, Dynatrace, AWS (Lambda, API Gateway, S3, DynamoDB, CDK)</div>
+      <div class="tech-line"><strong>Bancos de Dados:</strong> MongoDB, Redis, SQL Server, PostgreSQL, DynamoDB</div>
+      <div class="tech-line"><strong>Práticas:</strong> TDD, Agile, Scrum · <strong>IA Aplicada ao Desenvolvimento:</strong> IA Generativa, RAG, Agents, IBM Watson</div>
+    </div>
+
+    <div class="section">
+      <div class="section-heading">Educação</div>
+      <div class="edu-block">
+        <div class="entry-header">
+          <span class="entry-title">FIAP</span>
+          <span class="entry-date">Jul 2025 – Mai 2026</span>
+        </div>
+        <div class="entry-subtitle">Pós-graduação em Desenvolvimento Fullstack</div>
+        <ul class="edu-details">
+          <li>DDD, Microsserviços, Clean Architecture, Bancos de Dados (PostgreSQL, MongoDB, Redis), QA, DevOps e Cloud Architecture</li>
+        </ul>
+      </div>
+      <div class="edu-block">
+        <div class="entry-header">
+          <span class="entry-title">Universidade Anhembi Morumbi</span>
+          <span class="entry-date">Jul 2021 – Jun 2025</span>
+        </div>
+        <div class="entry-subtitle">Bacharelado em Ciência da Computação</div>
+        <ul class="edu-details">
+          <li>Compiladores, Cálculo, Física, Geometria Analítica, Grafos, POO, Algoritmos, Estruturas de Dados</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
